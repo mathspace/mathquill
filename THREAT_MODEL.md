@@ -65,3 +65,9 @@ This is a source-backed architecture model, not completed audit coverage. It lea
 
 Repository: https://github.com/mathspace/mathquill  
 Version: `457d04ded6282af50f7d99d21ce17536009eae1c`
+
+## Dependabot dependency-update boundary
+
+After the Dependabot configuration is merged, GitHub's Dependabot service reads the configured manifests, lockfiles and workflow references, contacts their upstream sources, and may create update branches and pull requests under its GitHub-managed identity. Repositories without matching manifests may produce a failed update job until a manifest is added. The configuration does not itself grant repository or registry access; effective Dependabot permissions, private dependency access and runner/network controls must be verified in GitHub settings.
+
+Upstream package releases and action references are untrusted inputs. A compromised upstream release or updater could propose a malicious change; executing updated dependencies in CI or deployments can cross into runner or application authority if the pull request is accepted. Review diffs and provenance, apply the repository's branch protection, checks and human approval before merge, and keep Dependabot/CI credentials least-privileged. Actual branch protection, approvals, secret availability and private-registry access are external settings and are not verified by this file. Security updates have a separate schedule and are not limited by the version-update filters.
